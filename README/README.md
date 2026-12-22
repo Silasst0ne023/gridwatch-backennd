@@ -60,5 +60,5 @@ Passwords are hashed before storage. Protected endpoints use JWT authentication.
 The frontend is maintained in the separate GRIDWATCH GH Frontend repository.
 
 ## Author
-GRIDWATCH GH Project
+Nazir Afaa
 
